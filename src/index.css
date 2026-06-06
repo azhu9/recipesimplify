@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+  --font-sans: 'Avenir Next', 'Segoe UI', system-ui, sans-serif;
+
+  --color-cream: #faf6ee;
+  --color-cream-dim: #f1ebdd;
+  --color-paper: #fffdf8;
+  --color-forest: #1b4332;
+  --color-forest-light: #2d6a4f;
+  --color-forest-pale: #e7efe8;
+  --color-charcoal: #2b2b28;
+  --color-charcoal-soft: #6b6760;
+  --color-clay: #b5651d;
+}
+
+@layer base {
+  body {
+    @apply bg-cream text-charcoal font-sans antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+  }
+}
+
+@layer utilities {
+  .animate-collapse {
+    transition: grid-template-rows 320ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: var(--color-forest-light);
+    border-radius: 9999px;
+  }
+}
